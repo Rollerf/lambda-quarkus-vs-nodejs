@@ -1,0 +1,8 @@
+# ---------
+# NODE.JS
+# ---------
+node_modules/
+dist/
+*.zip
+package-lock.json
+Pulumi*
